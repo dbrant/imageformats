@@ -22,7 +22,7 @@ namespace DmitryBrant.ImageFormats
     internal class ArtChunk
     {
         public int Tag;
-        public byte[] Payload = Array.Empty<byte>();
+        public byte[] Payload = [];
     }
 
     /// <summary>
@@ -33,7 +33,7 @@ namespace DmitryBrant.ImageFormats
     {
         public int Width;
         public int Height;
-        public byte[] Bgra = Array.Empty<byte>();
+        public byte[] Bgra = [];
         /// <summary>True if the image declared a transparent color, i.e. the alpha channel matters.</summary>
         public bool HasAlpha;
     }
