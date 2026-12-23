@@ -212,6 +212,10 @@ namespace DmitryBrant.ImageFormats
             {
                 bmp = LfpReader.Load(stream);
             }
+            else if (QoiReader.HasSignature(header))
+            {
+                bmp = QoiReader.Load(stream);
+            }
             else if (MngReader.HasSignature(header))
             {
                 bmp = MngReader.Load(stream);

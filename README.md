@@ -32,6 +32,7 @@ imageformats
 - .DDS (DirectDraw Surface textures, including BC1 to BC7 compressed ones, cube maps, texture arrays and volume textures)
 - .LFP, .LFR (Lytro light field camera pictures, both raw ones and refocus stacks)
 - .MNG, .JNG (Multiple-image Network Graphics animations, including ones with JNG and Delta-PNG images, and JPEG Network Graphics images)
+- .QOI (Quite OK Image format)
 - .CR2, .CR3, .CRW, .NEF, .NRW, .ARW, .SR2, .SRF, .PEF, .ORF, .RW2, .RWL, .RAF, .DNG, .SRW, .KDC, .MRW, .MOS, .X3F, and other camera raw images (reads the preview image embedded in the file)
 
 Usage
